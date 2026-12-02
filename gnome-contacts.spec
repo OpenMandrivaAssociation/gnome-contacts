@@ -2,11 +2,11 @@
 
 Name:		gnome-contacts
 Version:	51.0
-Release:	2
+Release:	3
 Summary:	Contacts manager for GNOME
 Group:		Graphical desktop/GNOME
 License:	GPLv2+
-Url:		https://live.gnome.org/ThreePointOne/Features/Contacts
+Url:		https://wiki.gnome.org/Apps/Contacts
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:  appstream-util
